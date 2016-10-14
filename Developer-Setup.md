@@ -55,7 +55,7 @@ Version: 2016.2
 10. Configure Integration tests
     1. Use JUnit
     2. Use Pattern type
-    3. (?!.*IntegrationTest).*$
+    3. .*IntegrationTest.*$
     4. Set Working directory to <ROOT>\sequence (the root of the sequence module on your disk).
     5. Set classpath to the Sequence module
 
