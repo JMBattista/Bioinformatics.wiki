@@ -47,15 +47,21 @@ Version: 2016.2
     2. src\test\java and src\test\scala should be tests
     3. resources directories should be resources
     4. build and target should be excluded
-9. Configure Unit tests
+9. Configure Unit Tests
     1. Use JUnit
     2. Use Pattern type 
     3. ^(?!.*IntegrationTest).*$ 
-    4. Set classpath to the Sequence module
-10. Configure Integration tests
+    4. In Whole Project
+10. Configure Integration Tests
     1. Use JUnit
     2. Use Pattern type
     3. .*IntegrationTest.*$
-    4. Set Working directory to <ROOT>\sequence (the root of the sequence module on your disk).
-    5. Set classpath to the Sequence module
+    4. In Whole Project
+    5. Set Working directory to <ROOT>\sequence (the root of the sequence module on your disk).
+11. Configure All Tests
+    1. Use JUnit
+    2. Use Pattern type
+    3. .*Test.*$
+    4. In Whole Project
+    5. Set Working directory to <ROOT>\sequence (the root of hte sequence module on your disk).
 
