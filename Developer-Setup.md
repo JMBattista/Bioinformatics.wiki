@@ -26,6 +26,10 @@ An IDE is not required and all build actions can be performed using Gradle.
 ## IntelliJ
 Version: 2016.2
 
+Quirks with IntelliJ
+* Will sometimes unregister lombok jar, alt+enter followed by add lombok jar to classpath will fix
+
+### Setup
 1. Create New Java Project in the BioInformatics directory
 2. Install the Scala and Lombok plugins.
 3. Configure Gradle Home in Settings
